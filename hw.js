@@ -10,7 +10,7 @@ function convertCurrency() {
         GBP: 0.85,
     };
 
-    // ${amount / currencies[currencyFrom] * currencies[currencyTo]}
+    
     function convert(amount, currencyFrom, currencyTo) {
         // convert from to usd
         const usdAmount = amount / currencies[currencyFrom];
@@ -51,11 +51,9 @@ function convertCurrency() {
             break;
 
         }
-
-        // same currency validation
         if (currencyFrom === currencyTo) {
 
-            console.log("You are converting the same currency");
+            console.log("You are not converting in different currencies");
             continue;
 
         }
@@ -64,7 +62,7 @@ function convertCurrency() {
 
     }
    
-    // amount validation
+
     let amount;
     while (true) {
 
@@ -72,7 +70,7 @@ function convertCurrency() {
         amount = parseFloat(rawAmount);
 
         if (!isNaN(amount) && amount > 0) {
-            break;  //valid input -> exit the loop
+            break;  
         }
 
         console.log("Invalid amount or less than or equal to 0");
@@ -88,18 +86,18 @@ function convertCurrency() {
 function goodbyes() {
 
     console.log("Thank you for using the currency converter");
-    console.log("Goodbye!");
+    console.log("Have a good one");
 
 }
 
-console.log("Welcome to CURRENCY CONVERTER!");
+console.log("Welcome to  our CURRENCY CONVERTER!");
 while (true) {
 
-    console.log(`What do you want to do${shouldContinue ? " next" : ""}?`);
-    console.log(`1. Convert currency${shouldContinue ? " again" : ""}`);
+    console.log(`What do you want to do exactly${shouldContinue ? " next" : ""}?`);
+    console.log(`1. Convert to currency${shouldContinue ? " again" : ""}`);
     console.log("2. Exit");
 
-    const choice = input("Enter your choice: ");
+    const choice = input("Enter number of your choice: ");
 
     if (choice === "1") {
 
@@ -112,7 +110,7 @@ while (true) {
 
     } else {
 
-        console.log("Invalid choice, try again!");
+        console.log("Incorrect choice, try again!");
 
     }
 
